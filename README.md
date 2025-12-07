@@ -112,7 +112,23 @@ WHERE email = 'ihre-admin@email.at';
 
 ## Deployment
 
-### Vercel
+### Netlify (Empfohlen)
+
+1. Verbinden Sie Ihr Repository mit Netlify
+2. Build-Einstellungen (werden automatisch aus `netlify.toml` gelesen):
+   - Build command: `npm run build`
+   - Publish directory: `.next`
+3. Konfigurieren Sie die Environment Variables:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+   - `SUPABASE_SERVICE_ROLE_KEY`
+   - `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY`
+   - `STRIPE_SECRET_KEY`
+   - `STRIPE_WEBHOOK_SECRET`
+   - `NEXT_PUBLIC_APP_URL` (Ihre Netlify Domain)
+4. Deploy
+
+### Vercel (Alternative)
 
 1. Verbinden Sie Ihr Repository mit Vercel
 2. Konfigurieren Sie die Environment Variables
